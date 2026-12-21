@@ -8,7 +8,7 @@ Estudio Ingeniería en Informática y me estoy formando en desarrollo backend co
 
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
-| Gestor de estacionamiento | Entradas, cobros según la Ley 20.967, caja por cajero y reportes. Se instala con un solo archivo y funciona sin internet | Python, SQLite, JavaScript |
+| Gestor de estacionamiento | Entradas, cobros por minuto o tramos según la Ley 20.967, caja por cajero y reportes. Se instala con un solo archivo y funciona sin internet | Python, SQLite, JavaScript |
 | [API de pedidos](https://github.com/pablo-backend/api-sistema-pedidos) | Usuarios, productos y pedidos, con permisos y control de stock | Python, FastAPI, SQLite |
 | [Gestor de clientes y ventas](https://github.com/pablo-backend/gestor-clientes-ventas-python) | Registra clientes y ventas desde la terminal | Python, SQLite |
 | [App de tareas](https://github.com/pablo-backend/todo-app-python) | Crea, completa y elimina tareas desde la terminal | Python, SQLite |
